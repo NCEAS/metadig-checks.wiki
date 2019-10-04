@@ -1,4 +1,4 @@
-During the September meeting we decided to check all of the check names to make sure that the nomenclature and check naming hierarchy levels were used consistently. After doing this, the following changes were recommended:
+During the September meeting we decided to check all of the check names to make sure that the nomenclature and check naming hierarchy levels were used consistently. After doing this, I recommend the following changes:
 
 1. Replace dataset with resource in all checke  
 1. creatorIdentifier > creator.identifier  
