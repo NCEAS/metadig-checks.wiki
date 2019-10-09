@@ -1,8 +1,8 @@
 During the September meeting we decided to check all of the check names to make sure that the nomenclature and check naming hierarchy levels were used consistently. After doing this, I recommend the following changes:
 
-1. Replace dataset with resource in all checke  
-1. creatorIdentifier > creator.identifier  
-1. creatorIdentifierType > creator.IdentifierType  
+1. Replace dataset with resource in all checks  
+1. creatorIdentifier > resource.creator.identifier  
+1. creatorIdentifierType > resource.creator.IdentifierType  
 1. entity.access > delete as resource.access already exists  
 1. entity.format.nonproprietary > resource.format.proprietary  
 1. keep entity.identifier and entity.identifierType  
@@ -24,3 +24,4 @@ During the September meeting we decided to check all of the check names to make 
 14. add metadata.licenseIdentifierType.present 
 15. entityNames.unique > entity.name.unique
 16. delete missing.value.codes as entity.attributeMissingValueCodes.present is there
+1. rename repo.* > repository.*
