@@ -2,7 +2,6 @@ present, resolvable, type.present?
 
 These are the identifiers we have:
 
-```
 |Exist|Add|Name|
 |:-- |:-- |:-- |
 ||award.funder.identifier.present|award.funder.identifier.present|
@@ -31,4 +30,3 @@ These are the identifiers we have:
 |resource.license.identifier.present||resource.license.identifier.present|
 ||resource.license.identifier.resolvable|resource.license.identifier.resolvable|
 |resource.license.identifier.type.present||resource.license.identifier.type.present|
-```
