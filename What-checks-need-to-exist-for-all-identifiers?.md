@@ -4,6 +4,7 @@ These are the identifiers we have:
 
 ```
 |Exist|Add|Name|
+|*-- |*-- |*-- |
 ||award.funder.identifier.present|award.funder.identifier.present|
 ||award.funder.identifier.resolvable|award.funder.identifier.resolvable|
 |award.funder.identifier.type.present||award.funder.identifier.type.present|
