@@ -30,3 +30,6 @@ These are the identifiers we have:
 |resource.license.identifier.present||resource.license.identifier.present|
 ||resource.license.identifier.resolvable|resource.license.identifier.resolvable|
 |resource.license.identifier.type.present||resource.license.identifier.type.present|
+|resource.publisher.identifier.present||resource.publisher.identifier.present|
+||resource.publisher.identifier.resolvable|resource.publisher.identifier.resolvable|
+||resource.publisher.identifier.type.present|resource.publisher.identifier.type.present|
