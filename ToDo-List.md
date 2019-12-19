@@ -47,6 +47,5 @@
 |quality is currently a first level item. Should it be entity.quality.* or resource.quality.\*||
 |we currently have creator.affiliation and resource.creator.affiliation. I think the creator.affiliation.*
 checks are supposed to be resource.creator.*|Fixed|
-|add we need
- resource.landingPage.resolvable||
+|add resource.landingPage.resolvable|Done|
 |should sampling.description be in resource or entity?||
