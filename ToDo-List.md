@@ -46,7 +46,7 @@
 |provenance is currently a first level item. Should it be entity.provenance.* or resource.provenance.\*||
 |quality is currently a first level item. Should it be entity.quality.* or resource.quality.\*||
 |we currently have creator.affiliation and resource.creator.affiliation. I think the creator.affiliation.*
-checks are supposed to be resource.creator.*||
+checks are supposed to be resource.creator.*|Fixed|
 |add we need
  resource.landingPage.resolvable||
 |should sampling.description be in resource or entity?||
