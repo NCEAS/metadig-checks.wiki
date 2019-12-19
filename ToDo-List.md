@@ -42,3 +42,11 @@
 |add resource.publisher.identifier.resolvable, .type.present|Done|
 |add resource.title.present|Done|
 |is enumerated.domains the same as entity.attributeEnumeratedDomains?||
+|coverage has contentType and in.arctic I think coverageType should be entity.coverageType as different entities in a dataset can have different coverage types. coverage.in.arctic seems like a specific check for ADC. My understanding is that the check.* checks are specific for ADC. I have not changed any of them. Should coverage.in.arctic be check.coverage.in.arctic?||
+|provenance is currently a first level item. Should it be entity.provenance.* or resource.provenance.\*||
+|quality is currently a first level item. Should it be entity.quality.* or resource.quality.\*||
+|we currently have creator.affiliation and resource.creator.affiliation. I think the creator.affiliation.*
+checks are supposed to be resource.creator.*||
+|add we need
+ resource.landingPage.resolvable||
+|should sampling.description be in resource or entity?||
