@@ -49,3 +49,4 @@
 checks are supposed to be resource.creator.*|Fixed|
 |add resource.landingPage.resolvable|Done|
 |should sampling.description be in resource or entity?||
+|Should all identifiers have a schema URI?||
